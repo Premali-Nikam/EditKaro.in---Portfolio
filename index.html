@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Editkaro.in | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+
+<header>
+
+  <div class="header-content">
+    <div class="title-left"><span id="edit">Edit</span>Karo<span id="dot">.</span>in</div>
+  </div>
+
+  <nav>
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="short">Short-form</button>
+    <button class="filter-btn" data-filter="long">Long-form</button>
+    <button class="filter-btn" data-filter="gaming">Gaming</button>
+    <button class="filter-btn" data-filter="football">Football</button>
+    <button class="filter-btn" data-filter="ecom">E - Commerce</button>
+    <button class="filter-btn" data-filter="doc">Documentary</button>
+    <button class="filter-btn" data-filter="grading">Color Grading</button>
+    <button class="filter-btn" data-filter="anime">Anime</button>
+    <button class="filter-btn" data-filter="ads">Ads</button>
+  </nav>
+</header>
+
+
+
+  <!-- Portfolio Grid -->
+  <section class="portfolio-grid">
+    <!-- Example Card -->
+    <div class="card" data-category="short">
+      <video src="short.mp4" muted loop></video>
+      <div class="meta">
+        <h3>Short-form Video</h3>
+        <p>Quick engaging edit</p>
+      </div>
+    </div>
+
+    <div class="card" data-category="gaming">
+      <video src="games.mp4" muted loop></video>
+      <div class="meta">
+        <h3>Gaming Edit</h3>
+        <p>Dynamic action cuts</p>
+      </div>
+    </div>
+
+    <div class="card" data-category="long">
+      <video src="short.mp4" muted loop></video>
+      <div class="meta">
+        <h3>Long-form Video</h3>
+        <p>Dynamic action cuts</p>
+      </div>
+    </div>
+
+    <div class="card" data-category="football">
+      <video src="football.mp4" muted loop></video>
+      <div class="meta">
+        <h3> Football Editx </h3>
+        <p>High-energy match highlights</p>
+      </div>
+    </div>
+
+    <div class="card" data-category="ecom">
+      <video src="ecommerce.mp4" muted loop></video>
+      <div class="meta">
+        <h3>E-Commerce Edit</h3>
+        <p>Product-driven visual storytelling</p>
+      </div>
+    </div>
+
+    <div class="card" data-category="doc">
+      <video src="Documentary.mp4" muted loop></video>
+      <div class="meta">
+        <h3>Documentary Edit</h3>
+        <p>Narrative-driven visual depth</p>
+      </div>
+    </div>
+
+    <div class="card" data-category="grading">
+      <video src="grading.mp4" muted loop></video>
+      <div class="meta">
+        <h3>Color Grading Edit</h3>
+        <p>Visual tone enhancement</p>
+      </div>
+    </div>
+
+    <div class="card" data-category="anime">
+      <video src="Documentary.mp4" muted loop></video>
+      <div class="meta">
+        <h3>Anime Edit</h3>
+        <p>Stylized motion and emotional beats</p>
+      </div>
+    </div>
+
+    <div class="card" data-category="ads">
+      <video src="ads.mp4" muted loop></video>
+      <div class="meta">
+        <h3> Ads Edit</h3>
+        <p>Impactful brand messaging</p>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox">
+    <span class="close">&times;</span>
+    <video id="lightbox-video" controls></video>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
